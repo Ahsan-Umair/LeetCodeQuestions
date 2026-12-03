@@ -32,6 +32,16 @@ Output: -1
 Explanation: Every character appears more than once.
 ```
 
+## Why the count must be complete
+
+For `s = "abac"`, the first `a` looks unique when it is first seen, but
+the `a` at index `2` changes its count to `2`. The first pass finishes with
+`{'a': 2, 'b': 1, 'c': 1}`.
+
+The second pass skips `a` at index `0` and returns index `1` for `b`. Both
+`b` and `c` appear once, so scanning the original string picks whichever
+comes first.
+
 ## Complexity
 
 - Time: `O(n)`, where `n` is the length of `s`.
