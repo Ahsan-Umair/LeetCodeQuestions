@@ -23,6 +23,8 @@ The solution uses **recursion with memoization** to avoid redundant calculations
 
 This converts the naive exponential recursion into an efficient linear pass.
 
+For example, `fib(4)` first finds `F(2) = 1` and `F(3) = 2`, then returns `F(4) = 3`. When the recursion needs `F(2)` again, it reads the stored value instead of calculating it a second time.
+
 ## Complexity
 
 | Metric | Value |
