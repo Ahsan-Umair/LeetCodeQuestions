@@ -15,6 +15,8 @@ For each number from `0` to `n`:
 
 Append each count to the result array.
 
+For `i = 5` (`101` in binary), the loop counts the final `1`, shifts to `10`, counts `0`, then shifts to `1` and counts the remaining `1`. It appends `2`. For `i = 0`, the loop does not run and the initial count `0` is appended.
+
 ## Example
 
 ```text
