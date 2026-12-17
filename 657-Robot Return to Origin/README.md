@@ -20,6 +20,8 @@ The robot ends at the origin when opposite movements cancel each other out:
 
 The solution checks both conditions using `str.count()`.
 
+For `"UDLR"`, each direction has one matching opposite move, so the robot finishes at `(0, 0)`. For `"UUD"`, one upward move remains unmatched, so the result is `False`. The order of moves does not affect the final position.
+
 ## Complexity
 
 - **Time:** `O(n)`, where `n` is the length of `moves`. The string is scanned a constant number of times.
