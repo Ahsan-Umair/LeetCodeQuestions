@@ -15,7 +15,9 @@ Reverse bits of a given 32 bits unsigned integer.
 
 ### Constraints
 
-- The input must be a **binary string** of length `32`.
+- The input `n` is an unsigned 32-bit integer (`0 <= n <= 2^32 - 1`). The binary strings shown above are visual representations of integer inputs.
+
+Padding to 32 bits matters: reversing only the visible digits of `1` would produce `1`, while reversing its full 32-bit form produces `10000000000000000000000000000000` (`2147483648`).
 
 ## Solution: String-Based Bit Reversal
 
